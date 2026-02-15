@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects | CodeTech Technologies</title>
+    <meta name="description" content="View the six flagship e-commerce projects by CodeTech Technologies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;700&family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="https://img.icons8.com/cloud-lighting" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header id="header" class="scrolled">
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-text">
+                    <div class="logo-icon">
+                        <div class="logo-icon-dots"></div>
+                    </div>
+                    Code<span>Tech</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Flagship <span>Projects</span></h1>
+                <p>A showcase of our most successful digital ventures in the New World.</p>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio section">
+            <div class="container">
+                <div class="project-grid">
+                    <div class="project-card" onclick="location.href='project-zenith.html'">
+                        <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?q=80&w=2070&auto=format&fit=crop"
+                            alt="Zenith Storefront">
+                        <div class="project-overlay">
+                            <h3>Zenith Storefront</h3>
+                            <p>Premium lifestyle boutique with integrated AI shopping assistant.</p>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="location.href='project-neon.html'">
+                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=2070&auto=format&fit=crop"
+                            alt="Neon Market">
+                        <div class="project-overlay">
+                            <h3>Neon Market</h3>
+                            <p>Streetwear-focused platform with real-time drop notifications.</p>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="location.href='project-ecosphere.html'">
+                        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1974&auto=format&fit=crop"
+                            alt="EcoSphere">
+                        <div class="project-overlay">
+                            <h3>EcoSphere</h3>
+                            <p>Sustainable marketplace specialized in carbon-neutral fulfillment.</p>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="location.href='project-nexus.html'">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070&auto=format&fit=crop"
+                            alt="Nexus CRM">
+                        <div class="project-overlay">
+                            <h3>Nexus CRM</h3>
+                            <p>A specialized customer relation tool for high-growth startups.</p>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="location.href='project-nova.html'">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1964&auto=format&fit=crop"
+                            alt="Nova Wallet">
+                        <div class="project-overlay">
+                            <h3>Nova Wallet</h3>
+                            <p>Next-gen digital asset management for global e-commerce.</p>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="location.href='project-streamline.html'">
+                        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=1974&auto=format&fit=crop"
+                            alt="StreamLine">
+                        <div class="project-overlay">
+                            <h3>StreamLine</h3>
+                            <p>Global logistics and tracking dashboard for high-volume vendors.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CodeTech Technologies. Building the Future Together.</p>
+        </div>
+    </footer>
+
+    <!-- AI Companion Chatbot -->
+    <div id="ai-companion" class="ai-chat">
+        <div class="chat-header">
+            <div class="bot-info">
+                <div class="bot-status"></div>
+                <span>Nova AI</span>
+            </div>
+            <button id="close-chat">&times;</button>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="message bot">
+                Hello! I am Nova, your CodeTech assistant. How can I help you today?
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="userInput" placeholder="Ask about CodeTech...">
+            <button id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <button id="chat-toggle" class="chat-toggle">
+        <i class="fas fa-comment-dots"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

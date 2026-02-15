@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Market | Project Detail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;700&family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="https://img.icons8.com/cloud-lighting" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header id="header" class="scrolled">
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-text">
+                    <div class="logo-icon">
+                        <div class="logo-icon-dots"></div>
+                    </div>
+                    Code<span>Tech</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Neon <span>Market</span></h1>
+                <p>High-Traffic Streetwear Drops Platform</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container project-detail-grid">
+                <div class="project-info-text">
+                    <h2>Project Overview</h2>
+                    <p>Neon Market was built for the fast-paced world of limited edition streetwear. The platform is
+                        engineered to handle massive spikes in traffic during "drop" events where thousands of users
+                        checkout simultaneously.</p>
+
+                    <h3 style="margin-top:2rem">How We Made It</h3>
+                    <p>We implemented a heavy caching layer and a queue-based checkout system to prevent server crashes.
+                        Every millisecond counts, so we optimized the critical rendering path to under 200ms.</p>
+                </div>
+                <div class="project-specs">
+                    <div class="spec-card">
+                        <h4>Technologies Used</h4>
+                        <ul>
+                            <li><i class="fab fa-js"></i> Vue.js 3</li>
+                            <li><i class="fas fa-bolt"></i> Redis Cache</li>
+                            <li><i class="fab fa-docker"></i> Kubernetes</li>
+                            <li><i class="fas fa-exchange-alt"></i> RabbitMQ</li>
+                        </ul>
+                    </div>
+                    <div class="spec-card">
+                        <h4>Architects</h4>
+                        <p><strong>Leo Carter</strong> (Backend)</p>
+                        <p><strong>Elena Vance</strong> (Growth)</p>
+                        <p><strong>Marcus Thorne</strong> (Creative)</p>
+                    </div>
+                    <a href="projects.html" class="btn primary" style="width:100%; text-align:center">Back to
+                        Projects</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CodeTech Technologies. Building the Future Together.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

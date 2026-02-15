@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeTech Technologies | Empowering the New World</title>
+    <meta name="description"
+        content="CodeTech Technologies - Helping entrepreneurs start their business for free. Expert e-commerce solutions for a new world.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;700&family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="https://img.icons8.com/cloud-lighting" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html" class="logo-text">
+                    <div class="logo-icon">
+                        <div class="logo-icon-dots"></div>
+                    </div>
+                    Code<span>Tech</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1 class="fade-in">Empowering the Next Generation of <span>Visionaries</span></h1>
+                    <p class="fade-in delay-1">We build your business foundation for $0. CodeTech Technologies is
+                        dedicated to launching dreams in the New World.</p>
+                    <div class="hero-btns fade-in delay-2">
+                        <a href="contact.html" class="btn primary">Start Your Journey</a>
+                        <a href="projects.html" class="btn secondary">View Our Work</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in delay-3">
+                    <div class="abstract-shape"></div>
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop"
+                        alt="Digital Business Solutions">
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Cards for Subpages -->
+        <section class="home-grid section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="icon-box"><i class="fas fa-info-circle"></i></div>
+                        <h3>Who We Are</h3>
+                        <p>Learn about our 6-pillar mission and the expert team of 8 architects building the future.</p>
+                        <a href="about.html" class="btn secondary"
+                            style="margin: 20px 0 0 0; padding: 10px 20px; font-size: 0.9rem;">About Us</a>
+                    </div>
+                    <div class="about-card">
+                        <div class="icon-box"><i class="fas fa-cogs"></i></div>
+                        <h3>The Ecosystem</h3>
+                        <p>Explore our end-to-end services from E-commerce Forge to high-level AI Integration.</p>
+                        <a href="services.html" class="btn secondary"
+                            style="margin: 20px 0 0 0; padding: 10px 20px; font-size: 0.9rem;">Services</a>
+                    </div>
+                    <div class="about-card">
+                        <div class="icon-box"><i class="fas fa-project-diagram"></i></div>
+                        <h3>Our Impact</h3>
+                        <p>See the 6 flagship projects we've launched to revolutionize the digital marketplace.</p>
+                        <a href="projects.html" class="btn secondary"
+                            style="margin: 20px 0 0 0; padding: 10px 20px; font-size: 0.9rem;">View Projects</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CodeTech Technologies. Building the Future Together.</p>
+        </div>
+    </footer>
+
+    <!-- AI Companion Chatbot -->
+    <div id="ai-companion" class="ai-chat">
+        <div class="chat-header">
+            <div class="bot-info">
+                <div class="bot-status"></div>
+                <span>Nova AI</span>
+            </div>
+            <button id="close-chat">&times;</button>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="message bot">
+                Hello! I am Nova, your CodeTech assistant. How can I help you today?
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="userInput" placeholder="Ask about CodeTech...">
+            <button id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Floating Chat Toggle -->
+    <button id="chat-toggle" class="chat-toggle">
+        <i class="fas fa-comment-dots"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
